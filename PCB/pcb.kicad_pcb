@@ -123,7 +123,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "../production/gerbers")
+			(outputdirectory "../production/gerbers/")
 		)
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-23"
